@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visit Valencia — Spain's City of Sun, Science & the Sea</title>
+  <meta name="description" content="A visitor's guide to Valencia, Spain: the City of Arts and Sciences, the Gothic old town, the Central Market, the Turia Gardens, Mediterranean beaches and the Albufera natural park." />
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER / NAV ============ -->
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Visit Valencia — home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="30" height="30" role="img">
+            <circle cx="16" cy="18" r="11" fill="#ff8a3d"/>
+            <circle cx="16" cy="18" r="11" fill="none" stroke="#e9631b" stroke-width="1"/>
+            <path d="M16 7c3-4 8-4 9-3-1 3-5 5-8 4z" fill="#3fae56"/>
+          </svg>
+        </span>
+        <span class="brand-text">Visit <strong>Valencia</strong></span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">
+          <span class="sr-only">Toggle menu</span>
+          <span class="bars" aria-hidden="true"></span>
+        </button>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#attractions">Attractions</a></li>
+          <li><a href="#nature">Sea &amp; Nature</a></li>
+          <li><a href="#plan">Plan Your Visit</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="wrap hero-content">
+      <p class="eyebrow">Comunitat Valenciana · Spain</p>
+      <h1>Valencia</h1>
+      <p class="tagline">Sun, science, and Mediterranean soul — where a futuristic skyline
+        rises beside a two-thousand-year-old old town.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#attractions">Explore attractions</a>
+        <a class="btn btn-ghost" href="#plan">Plan your visit</a>
+      </div>
+    </div>
+    <div class="hero-credit">Photo: City of Arts &amp; Sciences · Diego Delso, CC BY-SA</div>
+  </section>
+
+  <!-- ============ STATS STRIP ============ -->
+  <section class="stats" aria-label="Valencia at a glance">
+    <div class="wrap stats-grid">
+      <div class="stat"><span class="stat-num">2,100+</span><span class="stat-label">years of history</span></div>
+      <div class="stat"><span class="stat-num">~300</span><span class="stat-label">days of sunshine a year</span></div>
+      <div class="stat"><span class="stat-num">9 km</span><span class="stat-label">of riverbed turned park</span></div>
+      <div class="stat"><span class="stat-num">3rd</span><span class="stat-label">largest city in Spain</span></div>
+    </div>
+  </section>
+
+  <!-- ============ INTRO ============ -->
+  <section class="intro">
+    <div class="wrap intro-inner reveal">
+      <h2>The birthplace of paella, reimagined for the future</h2>
+      <p>
+        On Spain's sun-soaked eastern coast, Valencia blends the old and the audacious.
+        Wander Gothic streets and medieval gates in the morning, drift beneath Santiago
+        Calatrava's white sculptural architecture by afternoon, then watch the sun set over
+        a lagoon where paella was born. It's a walkable, bike-friendly city wrapped around a
+        nine-kilometre green park, fringed by golden Mediterranean beaches.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ ATTRACTIONS ============ -->
+  <section class="section" id="attractions">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <p class="eyebrow">Top sights</p>
+        <h2>Attractions you shouldn't miss</h2>
+        <p class="section-sub">From a UNESCO-listed silk exchange to Europe's largest aquarium —
+          filter the highlights or browse them all.</p>
+      </header>
+
+      <div class="filters reveal" role="group" aria-label="Filter attractions">
+        <button class="chip is-active" data-filter="all" aria-pressed="true">All</button>
+        <button class="chip" data-filter="architecture" aria-pressed="false">Architecture</button>
+        <button class="chip" data-filter="history" aria-pressed="false">History &amp; Old Town</button>
+        <button class="chip" data-filter="culture" aria-pressed="false">Culture &amp; Markets</button>
+        <button class="chip" data-filter="parks" aria-pressed="false">Parks &amp; Family</button>
+      </div>
+
+      <div class="grid cards" id="cardGrid">
+
+        <article class="card reveal" data-cat="architecture">
+          <div class="card-media">
+            <img src="images/city-of-arts.jpg" alt="The Hemisfèric and opera house of the City of Arts and Sciences reflected in water at sunset" loading="lazy" />
+            <span class="badge">Architecture</span>
+          </div>
+          <div class="card-body">
+            <h3>City of Arts &amp; Sciences</h3>
+            <p>Santiago Calatrava's gleaming, futuristic complex — a planetarium, science museum,
+              opera house and the Oceanogràfic, Europe's largest aquarium — set along the old
+              riverbed.</p>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="history">
+          <div class="card-media">
+            <img src="images/cathedral.jpg" alt="El Miguelete, the Gothic bell tower of Valencia Cathedral, against a blue sky" loading="lazy" />
+            <span class="badge">Gothic landmark</span>
+          </div>
+          <div class="card-body">
+            <h3>Cathedral &amp; El Miguelete</h3>
+            <p>A Gothic cathedral said to hold the Holy Grail. Climb the 207 steps of the
+              octagonal Miguelete bell tower for a sweeping panorama over the terracotta rooftops.</p>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="architecture">
+          <div class="card-media">
+            <img src="images/lonja.jpg" alt="The spiralling stone columns and vaulted ceiling of La Lonja de la Seda" loading="lazy" />
+            <span class="badge">UNESCO</span>
+          </div>
+          <div class="card-body">
+            <h3>La Lonja de la Seda</h3>
+            <p>A UNESCO World Heritage masterpiece of civil Gothic architecture. Its main hall
+              soars on palm-like spiralling columns — a monument to Valencia's golden age of silk.</p>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="culture">
+          <div class="card-media">
+            <img src="images/mercado-central.jpg" alt="The ornate stained-glass dome inside Valencia's Central Market" loading="lazy" />
+            <span class="badge">Modernista market</span>
+          </div>
+          <div class="card-body">
+            <h3>Mercado Central</h3>
+            <p>One of Europe's oldest working food markets, under a dazzling Art Nouveau roof of
+              tiles and stained glass. Nearly 1,000 stalls of jamón, seafood, oranges and spice.</p>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="parks">
+          <div class="card-media">
+            <img src="images/turia.jpg" alt="Palm-lined pond and fountain in the Turia Gardens near the Palau de la Música" loading="lazy" />
+            <span class="badge">Riverbed park</span>
+          </div>
+          <div class="card-body">
+            <h3>Turia Gardens</h3>
+            <p>After the river was diverted in 1957, its bed became a nine-kilometre ribbon of
+              green threading the city — perfect for cycling, jogging and the giant Gulliver playground.</p>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="history">
+          <div class="card-media">
+            <img src="images/el-carmen.jpg" alt="Plaza de la Virgen with the Turia fountain, basilica and cathedral" loading="lazy" />
+            <span class="badge">Old town</span>
+          </div>
+          <div class="card-body">
+            <h3>El Carmen &amp; Plaza de la Virgen</h3>
+            <p>The medieval heart of the city: tangled lanes and bold street art in Barrio del
+              Carmen, opening onto Plaza de la Virgen with its reclining Turia river-god fountain.</p>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="history">
+          <div class="card-media">
+            <img src="images/serranos.jpg" alt="The twin fortified towers of the Torres de Serranos city gate" loading="lazy" />
+            <span class="badge">City gate</span>
+          </div>
+          <div class="card-body">
+            <h3>Torres de Serranos</h3>
+            <p>A grand 14th-century Gothic gateway from the old city walls. Climb the battlements
+              for old-town views — and picture the fireworks that open the Fallas festival here.</p>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="parks">
+          <div class="card-media">
+            <img src="images/bioparc.jpg" alt="A gorilla sitting on grass at Bioparc Valencia" loading="lazy" />
+            <span class="badge">Family · zoo</span>
+          </div>
+          <div class="card-body">
+            <h3>Bioparc Valencia</h3>
+            <p>An immersive zoo that recreates the landscapes of Africa — savanna, wetlands and
+              equatorial forest — with barrier-free habitats for gorillas, lions, elephants and more.</p>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="no-results" id="noResults" hidden>No attractions in this category.</p>
+    </div>
+  </section>
+
+  <!-- ============ SEA & NATURE ============ -->
+  <section class="section section-alt" id="nature">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <p class="eyebrow">Beyond the centre</p>
+        <h2>Sea &amp; nature</h2>
+        <p class="section-sub">The Mediterranean and a storied lagoon are both minutes from downtown.</p>
+      </header>
+
+      <div class="feature reveal">
+        <div class="feature-media">
+          <img src="images/malvarrosa.jpg" alt="Golden-hour light over the wide sands of Malvarrosa beach with fishing boats" loading="lazy" />
+        </div>
+        <div class="feature-body">
+          <h3>Malvarrosa Beach</h3>
+          <p>A broad stretch of golden sand backed by a lively palm-lined promenade, the Paseo
+            Marítimo. It's the classic spot for a long lunch of seafood paella looking out to sea —
+            and an easy tram or bike ride from the old town.</p>
+        </div>
+      </div>
+
+      <div class="feature feature-reverse reveal">
+        <div class="feature-media">
+          <img src="images/albufera.jpg" alt="Visitors watching the sunset from a jetty over the Albufera lagoon" loading="lazy" />
+        </div>
+        <div class="feature-body">
+          <h3>Albufera Natural Park</h3>
+          <p>Ten kilometres south lies a vast freshwater lagoon ringed by rice paddies — the very
+            fields where Valencian paella was born. Take a sunset boat trip, watch the birdlife, and
+            eat authentic rice dishes in the village of El Palmar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PLAN YOUR VISIT ============ -->
+  <section class="section" id="plan">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <p class="eyebrow">Practical info</p>
+        <h2>Plan your visit</h2>
+      </header>
+
+      <div class="grid info-grid">
+        <div class="info-card reveal">
+          <div class="info-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6L19 19M19 5l-1.4 1.4M6.4 17.6L5 19"/></svg>
+          </div>
+          <h3>Best time to visit</h3>
+          <p>Spring (April–June) and autumn (September–October) bring warm, comfortable days.
+            Come in March for <strong>Las Fallas</strong>, the city's spectacular UNESCO-listed
+            fire festival. Summers are hot but perfect for the beach.</p>
+        </div>
+
+        <div class="info-card reveal">
+          <div class="info-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 16h4M4 10l2-5a2 2 0 0 1 1.9-1.3h8.2A2 2 0 0 1 18 5l2 5"/><path d="M4 10h16v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><circle cx="7.5" cy="14.5" r="1"/><circle cx="16.5" cy="14.5" r="1"/></svg>
+          </div>
+          <h3>Getting there</h3>
+          <p>Valencia Airport (VLC) is about 8&nbsp;km west of the centre, linked by metro. The
+            high-speed AVE train reaches Madrid in roughly 1h40m, and coastal trains connect
+            Barcelona and Alicante.</p>
+        </div>
+
+        <div class="info-card reveal">
+          <div class="info-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="17" r="3.2"/><circle cx="18" cy="17" r="3.2"/><path d="M6 17l4-8h4l3 5M10 9l2 4M9 6h3"/></svg>
+          </div>
+          <h3>Getting around</h3>
+          <p>The historic centre is compact and made for walking. Beyond it, an efficient
+            metro and tram network, city buses and the <strong>Valenbisi</strong> bike-share make
+            everything easy — including a scenic ride through the Turia Gardens.</p>
+        </div>
+
+        <div class="info-card reveal">
+          <div class="info-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s5 3 5 9a5 5 0 0 1-10 0c0-2 1-3 1-3 0 1.5 1 2 1 2 0-3 3-5 3-9z"/><path d="M8 21h8"/></svg>
+          </div>
+          <h3>Festivals &amp; food</h3>
+          <p>Time your trip around Las Fallas (mid-March) or the Tomatina nearby in August. Any
+            time, taste true paella valenciana, sip cool <strong>horchata</strong> with fartons,
+            and graze the tapas bars of El Carmen.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <span class="brand-text">Visit <strong>Valencia</strong></span>
+        <p>An independent visitor's guide to Valencia, Spain — its sights, sea and Mediterranean way of life.</p>
+      </div>
+      <div class="footer-credits">
+        <h4>Photo credits</h4>
+        <p>All photographs are sourced from <a href="https://commons.wikimedia.org" rel="noopener">Wikimedia Commons</a>
+          under free licenses (CC BY, CC BY-SA and CC0). Photographers include Diego Delso, Javier Boadella,
+          Joanbanjo, Carlos Teixidor Cadenas, Alberto&#8209;g&#8209;rovi, Manuel Martín Vicente and Irenemoya.
+          Full attribution for each image is listed in <code>images/CREDITS.txt</code>.</p>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>Made as an informational guide · Not affiliated with any official tourism body.</p>
+      <a href="#top" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+﻿IMAGE CREDITS - Valencia Tourist Information Website
+====================================================
+All images sourced from Wikimedia Commons under free licenses.
+Generated: 2026-08-08
+
+hero.jpg
+  Title:   Museo Príncipe Felipe, Ciudad de las Artes y las Ciencias, Valencia, España, 2014-06-29, DD 59.JPG
+  Author:  Diego Delso
+  License: CC BY-SA 3.0  https://creativecommons.org/licenses/by-sa/3.0
+  Source:  https://commons.wikimedia.org/wiki/File:Museo_Príncipe_Felipe,_Ciudad_de_las_Artes_y_las_Ciencias,_Valencia,_España,_2014-06-29,_DD_59.JPG
+
+city-of-arts.jpg
+  Title:   Hemisferic y Palacio de las Artes Reina Sofia, Valencia.jpg
+  Author:  Javier Boadella
+  License: CC BY-SA 3.0  https://creativecommons.org/licenses/by-sa/3.0
+  Source:  https://commons.wikimedia.org/wiki/File:Hemisferic_y_Palacio_de_las_Artes_Reina_Sofia,_Valencia.jpg
+
+cathedral.jpg
+  Title:   El Miguelete o Micalet, torre de la catedral de Valencia, España.JPG
+  Author:  CARLOS TEIXIDOR CADENAS
+  License: CC BY-SA 3.0  https://creativecommons.org/licenses/by-sa/3.0
+  Source:  https://commons.wikimedia.org/wiki/File:El_Miguelete_o_Micalet,_torre_de_la_catedral_de_Valencia,_España.JPG
+
+lonja.jpg
+  Title:   Lonja de la Seda, Valencia, España, 2014-06-29, DD 22.JPG
+  Author:  Diego Delso
+  License: CC BY-SA 3.0  https://creativecommons.org/licenses/by-sa/3.0
+  Source:  https://commons.wikimedia.org/wiki/File:Lonja_de_la_Seda,_Valencia,_España,_2014-06-29,_DD_22.JPG
+
+mercado-central.jpg
+  Title:   Mercado Central, Valencia, España, 2014-06-30, DD 116.JPG
+  Author:  Diego Delso
+  License: CC BY-SA 4.0  https://creativecommons.org/licenses/by-sa/4.0
+  Source:  https://commons.wikimedia.org/wiki/File:Mercado_Central,_Valencia,_España,_2014-06-30,_DD_116.JPG
+
+turia.jpg
+  Title:   Estany davant del palau de la Música, València.JPG
+  Author:  Joanbanjo
+  License: CC BY-SA 3.0  https://creativecommons.org/licenses/by-sa/3.0
+  Source:  https://commons.wikimedia.org/wiki/File:Estany_davant_del_palau_de_la_Música,_València.JPG
+
+el-carmen.jpg
+  Title:   Plaza de la Virgen, Valencia, España, 2014-06-30, DD 163.JPG
+  Author:  Diego Delso
+  License: CC BY-SA 3.0  https://creativecommons.org/licenses/by-sa/3.0
+  Source:  https://commons.wikimedia.org/wiki/File:Plaza_de_la_Virgen,_Valencia,_España,_2014-06-30,_DD_163.JPG
+
+serranos.jpg
+  Title:   Puerta de los Serranos, Valencia, España, 2014-06-30, DD 86.JPG
+  Author:  Diego Delso
+  License: CC BY-SA 4.0  https://creativecommons.org/licenses/by-sa/4.0
+  Source:  https://commons.wikimedia.org/wiki/File:Puerta_de_los_Serranos,_Valencia,_España,_2014-06-30,_DD_86.JPG
+
+bioparc.jpg
+  Title:   Gorilla-bioparc-valencia-2012.jpg
+  Author:  Alberto-g-rovi
+  License: CC BY-SA 3.0  https://creativecommons.org/licenses/by-sa/3.0
+  Source:  https://commons.wikimedia.org/wiki/File:Gorilla-bioparc-valencia-2012.jpg
+
+malvarrosa.jpg
+  Title:   Playa de la Malvarrosa (Valencia) 01.jpg
+  Author:  Manuel Martín Vicente from Spain
+  License: CC BY 2.0  https://creativecommons.org/licenses/by/2.0
+  Source:  https://commons.wikimedia.org/wiki/File:Playa_de_la_Malvarrosa_(Valencia)_01.jpg
+
+albufera.jpg
+  Title:   Albufera - Junio2021.jpg
+  Author:  Irenemoya
+  License: CC BY-SA 4.0  https://creativecommons.org/licenses/by-sa/4.0
+  Source:  https://commons.wikimedia.org/wiki/File:Albufera_-_Junio2021.jpg
+
