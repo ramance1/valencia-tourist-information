@@ -107,6 +107,27 @@ img { display: block; max-width: 100%; }
 .nav-toggle[aria-expanded="true"] .bars::before { transform: translateY(6px) rotate(45deg); }
 .nav-toggle[aria-expanded="true"] .bars::after  { transform: translateY(-6px) rotate(-45deg); }
 
+/* ---------------- Theme toggle ---------------- */
+.header-right { display: flex; align-items: center; gap: .5rem; }
+.theme-toggle {
+  display: grid; place-items: center; width: 42px; height: 42px;
+  border: 1px solid var(--line); background: var(--card-bg); color: var(--ink);
+  border-radius: 11px; cursor: pointer; transition: color .2s, border-color .2s, background .2s;
+}
+.theme-toggle:hover { color: var(--coral-deep); border-color: var(--coral); }
+.theme-toggle svg { grid-area: 1 / 1; }
+/* Show the icon for the theme you'd switch TO: moon in light mode, sun in dark mode */
+.theme-toggle .icon-sun { display: none; }
+.theme-toggle .icon-moon { display: block; }
+@media (prefers-color-scheme: dark) {
+  .theme-toggle .icon-sun { display: block; }
+  .theme-toggle .icon-moon { display: none; }
+}
+:root[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
+:root[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+:root[data-theme="light"] .theme-toggle .icon-sun { display: none; }
+:root[data-theme="light"] .theme-toggle .icon-moon { display: block; }
+
 /* ---------------- Buttons ---------------- */
 .btn {
   display: inline-block; text-decoration: none; font-weight: 700; font-size: 1rem;

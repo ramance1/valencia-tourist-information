@@ -29,6 +29,24 @@
     });
   }
 
+  /* ---- Light / dark theme toggle ---- */
+  var themeToggle = document.getElementById("themeToggle");
+
+  function currentTheme() {
+    var explicit = document.documentElement.getAttribute("data-theme");
+    if (explicit === "light" || explicit === "dark") return explicit;
+    return (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)
+      ? "dark" : "light";
+  }
+
+  if (themeToggle) {
+    themeToggle.addEventListener("click", function () {
+      var next = currentTheme() === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      try { localStorage.setItem("theme", next); } catch (e) {}
+    });
+  }
+
   /* ---- Attraction filtering ---- */
   var chips = document.querySelectorAll(".chip");
   var cards = document.querySelectorAll("#cardGrid .card");
